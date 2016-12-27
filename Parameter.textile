@@ -34,5 +34,6 @@ h3. General (most important first)
 | ==-q/--minmapping_qual== | Minimum mapping quality of alignment to be taken into account. Default: 20 |
 | ==-n/--num_reads_report== | Number of read names to be reported that support the SV in the vcf file. Default: 0 |
 | ==-t/--threads== | Maximum number of threads to use. Note this is currently not supported. Default: 3 |
+| ==--tmp_file== | Optional path to write tmp files to. Default : . |
 | ==--version== | Shows the current version. |
 | ==-h/--help== | Shows the help message. |
