@@ -25,10 +25,10 @@ cd ../bin/sniffles*
 ./sniffles</pre>
 
 Note Mac users often have to provide parameters to the cmake command:
-<pre>cmake -D CMAKE_C_COMPILER=/opt/local/bin/gcc-mp-4.7 -D CMAKE_CXX_COMPILER=/opt/local/bin/g++-mp-4.7 .. </pre>
+<pre>cmake -D CMAKE_C_COMPILER=/opt/local/bin/gcc-mp-4.7 -D CMAKE_CXX_COMPILER=/opt/local/bin/g++-mp-4.7 .. 
+</pre>
 
 # Quick start
-
 Make sure you have a sorted bam file wither from ngmlr or from bwa. For the later make sure you have used -M parameter for mapping to mark witch alignments are primary and which are secondary!
 
 <pre>
