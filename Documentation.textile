@@ -25,7 +25,7 @@ h3. Output
 Sniffles support vcf and bedpe output format, but you have to specify one:
  
 | ==-v/--vcf <path>== | Name of the vcf file to be reported |
-| ==-b/--bedpe <path>== | Name of the bedbe file to be reported |
+| ==-b/--bedpe <path>== | Name of the bedpe file to be reported |
 
 h3. General (most important first)
 
