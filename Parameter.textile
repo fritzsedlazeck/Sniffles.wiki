@@ -1,10 +1,6 @@
 h1. Command line Interface
 
 <pre>
-Usage:  ngm [-c <path>] -q <reads> -r <reference> [-o <output>] [parameter]
-</pre>
-
-<pre>
    ./sniffles  -m <string> [-s <int>] [--max_num_splits <int>] [-q <int>]
                [-l <int>] [-v <string>] [-b <string>] [-t <int>] [-d <int>]
                [--tmp_file <string>] [-n <int>] [--cluster] [--genotype]
