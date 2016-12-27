@@ -33,6 +33,8 @@ h3. General (most important first)
 | ==-d/--max_distance== | Maximum distance to group SV together. Sniffles estimates this parameter during runtime to group together SVs reported by different reads. Default: 1kb |
 | ==--max_num_splits== | Maximum number of split segments a read is aligned at before it is ignored. Default: 7 |
 | ==-l/--min_length== | Minimum length of SV to be reported. Default: 30bp |
+| ==--genotype== | Performs genotype estimation |
+| ==--cluster== | Performs read based phasing to mark SVs that occur together | 
 | ==-q/--minmapping_qual== | Minimum mapping quality of alignment to be taken into account. Default: 20 |
 | ==-n/--num_reads_report== | Number of read names to be reported that support the SV in the vcf file. Default: 0 |
 | ==-t/--threads== | Maximum number of threads to use. Note this is currently not supported. Default: 3 |
