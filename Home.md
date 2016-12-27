@@ -15,7 +15,7 @@ Furthermore, Sniffles incorporates multiple auto tuning functions to determine d
 # How to build Sniffles
 <pre>wget https://github.com/fritzsedlazeck/Sniffles/archive/master.tar.gz -O Sniffles.tar.gz
 tar xzvf Sniffles.tar.gz
-cd Sniffles/
+cd Sniffles-master/
 mkdir -p build/
 cd build/
 cmake ..
