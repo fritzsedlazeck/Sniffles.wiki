@@ -27,3 +27,12 @@ cd ../bin/sniffles*
 Note Mac users often have to provide parameters to the cmake command:
 <pre>cmake -D CMAKE_C_COMPILER=/opt/local/bin/gcc-mp-4.7 -D CMAKE_CXX_COMPILER=/opt/local/bin/g++-mp-4.7 .. </pre>
 
+h1. Quick start
+
+Make sure you have a sorted bam file wither from ngmlr or from bwa. For the later make sure you have used -M parameter for mapping to mark witch alignments are primary and which are secondary!
+
+<pre>
+ ./sniffles -m mapped.sort.bam -v output.vcf
+</pre>
+
+This produces an output.vcf file, which includes all SVs that were called by the default parameter. Note you have to adjust the parameters for low coverage cases.
