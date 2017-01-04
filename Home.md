@@ -29,7 +29,7 @@ Note Mac users often have to provide parameters to the cmake command:
 </pre>
 
 # Quick start
-Make sure you have a sorted bam file wither from ngmlr or from bwa. For the later make sure you have used -M parameter for mapping to mark witch alignments are primary and which are secondary!
+Make sure you have a sorted bam file either from ngmlr or from bwa. For the later make sure you have used -M parameter for mapping to mark which alignments are primary and which are secondary!
 
 <pre>
  ./sniffles -m mapped.sort.bam -v output.vcf
