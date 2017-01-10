@@ -24,6 +24,7 @@ Sniffles report multiple information in the Info field. The entries are delimite
 | END= | The position (bp) of the second breakpoint of the SV reported. |
 | SVTYPE= | The type of the SV. (see Alt field above) |
 | SUPTYPE= | Indicates what evidence supports the SVs (SR: Split Reads, AL: Alignment, NR: Noisy Region). |
+| RNAMES= | A comma separated list of read names that support the SV event. Controlled by -n Parameter. |
 | SVLEN= | Indicates the length of SVs. |
 | STRANDS= | Strand information at both breakpoints. |
 | RE= | Number of reads supporting the variance. |
