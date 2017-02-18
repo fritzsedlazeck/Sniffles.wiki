@@ -6,23 +6,33 @@ SV are larger events on the genome (e.g. deletions, duplications, insertions, in
 Furthermore, Sniffles incorporates multiple auto tuning functions to determine data set depending parameter to reduce the overall risk of falsely infer SVs. 
 
 # Download
-[Newest release](https://github.com/fritzsedlazeck/SURVIVOR/releases)
+[Newest release](https://github.com/fritzsedlazeck/Sniffles/releases)
 
-[Code (.zip)](https://github.com/fritzsedlazeck/SURVIVOR/archive/master.zip)
+[Code (.zip)](https://github.com/fritzsedlazeck/Sniffles/archive/master.zip)
 
-[Code (.tar.gz)](https://github.com/fritzsedlazeck/SURVIVOR/archive/master.tar.gz)
+[Code (.tar.gz)](https://github.com/fritzsedlazeck/Sniffles/archive/master.tar.gz)
 
-# How to build SURVIVOR
-<pre>wget https://github.com/fritzsedlazeck/SURVIVOR/archive/master.tar.gz -O SURVIVOR.tar.gz
-tar xzvf SURVIVOR.tar.gz
-cd SURVIVOR-master/Debug
+# How to build Sniffles
+<pre>wget https://github.com/fritzsedlazeck/Sniffles/archive/master.tar.gz -O Sniffles.tar.gz
+tar xzvf Sniffles.tar.gz
+cd Sniffles-master/
+mkdir -p build/
+cd build/
+cmake ..
 make
-./SURVIVOR</pre>
+
+cd ../bin/sniffles*
+./sniffles</pre>
+
+Note Mac users often have to provide parameters to the cmake command:
+<pre>cmake -D CMAKE_C_COMPILER=/opt/local/bin/gcc-mp-4.7 -D CMAKE_CXX_COMPILER=/opt/local/bin/g++-mp-4.7 .. 
+</pre>
 
 # Quick start
-## Simulate and evaluate SVs:
+Make sure you have a sorted bam file either from ngmlr or from bwa. For the later make sure you have used -M parameter for mapping to mark which alignments are primary and which are secondary!
 
+<pre>
+ ./sniffles -m mapped.sort.bam -v output.vcf
+</pre>
 
-## Combining SVs calls from the same sample/ Consensus calling:
-
-
+This produces an output.vcf file, which includes all SVs that were called by the default parameter. Note you have to adjust the parameters for low coverage cases.
