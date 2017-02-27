@@ -30,7 +30,7 @@ Sniffles report multiple information in the Info field. The entries are delimite
 | SVLEN= | Indicates the length of SVs. |
 | STRANDS= | Strand information at both breakpoints. |
 | RE= | Number of reads supporting the variance. |
-| AF= | Allele frequency (only if run with --genotype |
+| AF= | Allele frequency (only if run with --genotype) |
 
 * BEDPE format
 BEDPE format follows a bed file format, which is also tab delimited. 
