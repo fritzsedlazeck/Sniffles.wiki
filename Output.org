@@ -22,6 +22,7 @@ Sniffles report multiple information in the Info field. The entries are delimite
 | IMPRECISE/PRECISE | Indicates the confidence of the exact breakpoint positions (bp). |
 | CHR2=| The chromosome of the second breakpoint of the SV reported. | 
 | END= | The position (bp) of the second breakpoint of the SV reported. |
+| ZMW= | For PacBio based reads, shows the number of ZMW that support the SV. |
 | SVTYPE= | The type of the SV. (see Alt field above) |
 | SUPTYPE= | Indicates what evidence supports the SVs (SR: Split Reads, AL: Alignment, NR: Noisy Region). |
 | STD_quant_start= | the standard deviation of the start breakpoints. |
@@ -29,6 +30,7 @@ Sniffles report multiple information in the Info field. The entries are delimite
 | RNAMES= | A comma separated list of read names that support the SV event. Controlled by -n Parameter. |
 | SVLEN= | Indicates the length of SVs. |
 | STRANDS= | Strand information at both breakpoints. |
+| SEQ= | If reportable shows the sequence of the indels. |
 | RE= | Number of reads supporting the variance. |
 | AF= | Allele frequency (only if run with --genotype) |
 
