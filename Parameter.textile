@@ -33,7 +33,14 @@ h3. General (most important first)
 | ==--cluster== | Performs read based phasing to mark SVs that occur together. |
 | ==-q/--minmapping_qual== | Minimum mapping quality of alignment to be taken into account. Default: 20 |
 | ==-n/--num_reads_report== | Number of read names to be reported that support the SV in the vcf file. Default: 0 |
+| ==-r/--min_seq_size== | Discard read if non of its segment is larger then this. Default: 2kb |
+| ==-z/--min_zmw== | Discard SV that are not supported by at least x zmws. This applies only for PacBio recognizable reads. Default: 0 |
 | ==-t/--threads== | Maximum number of threads to use. Note this is currently not supported. Default: 3 |
+| ==--Ivcf== | Provided vcf file that enables forced calling. Default : ""|
 | ==--tmp_file== | Optional path to write tmp files to. Default : . |
+| ==--ignore_sd== | Ignores the sd based filtering. default: false |
+| ==--report_BND== | Reports the inversions and translocations as BND events. Default: false |
+| ==--report_seq== | Reports the sequences for insertions and deletions events. Default: false |
+| ==-f/--allelefreq== | Filters the SV calls based on the allele frequency. Default: 0.0 |
 | ==--version== | Shows the current version. |
 | ==-h/--help== | Shows the help message. |
