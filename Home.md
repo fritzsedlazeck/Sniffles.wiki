@@ -41,5 +41,7 @@ Make sure you have a sorted bam file either from ngmlr or from bwa. For the late
 
 This produces an output.vcf file, which includes all SVs that were called by the default parameter. Note you have to adjust the parameters for low coverage cases.
 
+If you are interested in calling SVs across multiple samples: [Population calling](https://github.com/fritzsedlazeck/Sniffles/wiki/SV-calling-for-a-population)
+
 # Test data:
 The folder test_data includes an example of a small deletion that you can run to check the correct installation of Sniffles on your system. See the README in that folder for instructions and approximately runtime. 
