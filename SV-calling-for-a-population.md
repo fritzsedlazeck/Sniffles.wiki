@@ -43,7 +43,7 @@ and
 
 
 `
-./SURVIVOR merge vcf_files_raw_calls.txt 1000 -1 1 -1 -1 -1 merged_gt_SURVIVOR_1kbpdist_typesave.vcf
+./SURVIVOR merge vcf_files_gt_calls.txt 1000 -1 1 -1 -1 -1 merged_gt_SURVIVOR_1kbpdist_typesave.vcf
 `
 
 The -1 for the minimum SV caller is necessary to obtain all calls even if they might be 0/0 in all samples. 
