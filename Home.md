@@ -28,6 +28,8 @@ Note Mac users often have to provide parameters to the cmake command:
 <pre>cmake -D CMAKE_C_COMPILER=/opt/local/bin/gcc-mp-4.7 -D CMAKE_CXX_COMPILER=/opt/local/bin/g++-mp-4.7 .. 
 </pre>
 
+Note that you will need to adjust the paths. In addition, I recommend using homebrew to install gcc with openmp support. 
+
 ## Using bioconda:
 
 https://bioconda.github.io/recipes/sniffles/README.html
