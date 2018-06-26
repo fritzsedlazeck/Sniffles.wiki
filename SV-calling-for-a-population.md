@@ -8,15 +8,17 @@ This is done by running Sniffles on every sample. For example:
 ` 
 
 # 2. Merge all the vcf files across all samples
-First obtain SURVIVOR from here: [SURVIVOR_github](https://github.com/fritzsedlazeck/SURVIVOR)
+First, obtain SURVIVOR from here: [SURVIVOR_github](https://github.com/fritzsedlazeck/SURVIVOR)
 
-First, we need to put all file paths over all vcf files together e.g.:
+Please sort the files prior to merging. 
+
+Second, we need to put all file paths over all vcf files together e.g.:
 
 `
 ls *sample.vcf > vcf_files_raw_calls.txt
 `
 
-Second, we call SURVIVOR to merge these into one vcf file:
+Third, we call SURVIVOR to merge these into one vcf file:
 
 `
 ./SURVIVOR merge vcf_files_raw_calls.txt 1000 1 1 -1 -1 -1 merged_SURVIVOR_1kbpdist_typesave.vcf
