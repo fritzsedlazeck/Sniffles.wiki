@@ -10,7 +10,7 @@ The vcf format is a standard format for SNPs that got recently extended to struc
 | Ref | The sequence of the reference is always set to N. |
 | Alt | Shows the type of the SVs. Sniffles report deletions (DEL), duplications (DUP), insertions (INS), inversion (INV) and translocations (TRA) as the standard types. Furthermore, we report inverted duplications (INVDUP). Sniffles report cases where it is not certain what type the SVs is e.g. DEL/INV. |
 | Quality | This is currently not indicated. | 
-| Filter | This is currently always set to be PASS | 
+| Filter | This is currently always set to be PASS or UNRESOLVED which means for insertions that the length could not have been resolved. | 
 | Info| Provides a list of information (see below) | 
 | FORMAT | Provides information about the next tag |
 | Sample information| Depending on the way sniffles was run: Genotype estimation:Reads supporting the reference: Reads supporting the variant. | 
