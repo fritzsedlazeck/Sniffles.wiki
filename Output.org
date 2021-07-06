@@ -2,18 +2,18 @@ Sniffles provide two different output formats VCF and BEDPE. Here we describe th
 
 * VCF format
 
-The vcf format is a standard format for SNPs that got recently extended to structural variations. It follows a tab delimited file with different information for each SVs:
+The vcf format is a standard format for SNPs that got recently extended to structural variations. It follows a tab-delimited file with different information for each SVs:
 
 | chromosome | The chromosome name where the SVs occurred |
 | position | Starting breakpoint position of the SVs. | 
 | ID | the id of the SVs. SVs with the same ID belong together. They are indicated by _X, where X is an increasing number. |
-| Ref | The sequence of the reference is always set to N. |
-| Alt | Shows the type of the SVs. Sniffles report deletions (DEL), duplications (DUP), insertions (INS), inversion (INV) and translocations (TRA) as the standard types. Furthermore, we report inverted duplications (INVDUP). Sniffles report cases where it is not certain what type the SVs is e.g. DEL/INV. |
+| Ref | The sequence of the reference if not otherwise specified only an N. |
+| Alt | Shows the type of the SVs. Sniffles report deletions (DEL), duplications (DUP), insertions (INS), inversion (INV) and translocations (TRA) as the standard types. Furthermore, we report inverted duplications (INVDUP). Sniffles report cases where it is not certain what type the SVs is e.g. DEL/INV. This field can also just be the sequence representing the insertion or deletion. |
 | Quality | This is currently not indicated. | 
 | Filter | This is currently always set to be PASS or UNRESOLVED which means for insertions that the length could not have been resolved. | 
 | Info| Provides a list of information (see below) | 
 | FORMAT | Provides information about the next tag |
-| Sample information| Depending on the way sniffles was run: Genotype estimation:Reads supporting the reference: Reads supporting the variant. | 
+| Sample information| Depending on the way sniffles was run: Genotype estimation: Reads supporting the reference: Reads supporting the variant. | 
 
 ** Info field description
 Sniffles report multiple information in the Info field. The entries are delimited by ;.
@@ -27,15 +27,14 @@ Sniffles report multiple information in the Info field. The entries are delimite
 | SUPTYPE= | Indicates what evidence supports the SVs (SR: Split Reads, AL: Alignment, NR: Noisy Region). |
 | STD_quant_start= | the standard deviation of the start breakpoints. |
 | STD_quant_stop= | the standard deviation of the stop breakpoints. |  
-| RNAMES= | A comma separated list of read names that support the SV event. Controlled by -n Parameter. |
+| RNAMES= | A comma-separated list of read names that support the SV event. Controlled by -n Parameter. |
 | SVLEN= | Indicates the length of SVs. |
 | STRANDS= | Strand information at both breakpoints. |
-| SEQ= | If reportable shows the sequence of the indels. |
 | RE= | Number of reads supporting the variance. |
 | AF= | Allele frequency (only if run with --genotype) |
 
 * BEDPE format
-BEDPE format follows a bed file format, which is also tab delimited. 
+BEDPE format follows a bed file format, which is also tab-delimited. 
 
 
 
