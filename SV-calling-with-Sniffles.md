@@ -10,7 +10,7 @@ Memory requirements will increase with the number of threads used.
 
 ## Example
 ```bash
-sniffles --input sample.bam --vcf sample.vcf.gz --reference reference.fasta --snf sample.snf
+sniffles --input sample.bam --vcf sample_germline_sv.vcf.gz --reference reference.fasta --snf sample.snf
 ```
 
 # Population SV calling
@@ -33,11 +33,12 @@ sniffles --input sample1.snf sample2.snf sample3.snf --vcf population.vcf.gz
 # Mosaic/low-frequency SV calling
 
 * To call mosaic SV with Sniffles we need to use the `--mosaic` flag.
+* Mosaic calling reports SVs with variant allele frequencies (VAF) between 5 and 20%.  
 * Same as before, to output deletion (DEL SV) sequences, the reference genome (.fasta) must be specified using e.g. `--reference reference.fasta`.
 * Here, we can also output the binary SNF file (`--snf` option is required).
 
 ## Example
 ```bash
 # Mosaic SV calling
-sniffles --input sample1.bam --vcf sample1.vcf.gz --reference reference.fasta --mosaic
+sniffles --input sample.bam --vcf sample_mosaic_sv.vcf.gz --reference reference.fasta --mosaic
 ```
