@@ -8,42 +8,37 @@ Furthermore, Sniffles incorporates multiple auto tuning functions to determine d
 # Download
 [Newest release](https://github.com/fritzsedlazeck/Sniffles/releases)
 
-[Code (.zip)](https://github.com/fritzsedlazeck/Sniffles/archive/master.zip)
+[Code (.zip)](https://github.com/fritzsedlazeck/Sniffles/archive/refs/tags/v2.2.zip)
 
-[Code (.tar.gz)](https://github.com/fritzsedlazeck/Sniffles/archive/master.tar.gz)
+[Code (.tar.gz)](https://github.com/fritzsedlazeck/Sniffles/archive/refs/tags/v2.2.tar.gz)
 
-# How to build Sniffles
-<pre>wget https://github.com/fritzsedlazeck/Sniffles/archive/master.tar.gz -O Sniffles.tar.gz
-tar xzvf Sniffles.tar.gz
-cd Sniffles-master/
-mkdir -p build/
-cd build/
-cmake ..
-make
+# Installation
+You can install Sniffles2 using pip or conda using:
+<pre> pip install sniffles </pre>
+or
+<pre> conda install sniffles=2.0 </pre>
 
-cd ../bin/sniffles*
-./sniffles</pre>
-
-Note Mac users often have to provide parameters to the cmake command:
-<pre>cmake -D CMAKE_C_COMPILER=/opt/local/bin/gcc-mp-4.7 -D CMAKE_CXX_COMPILER=/opt/local/bin/g++-mp-4.7 .. 
-</pre>
-
-Note that you will need to adjust the paths. In addition, I recommend using homebrew to install gcc with openmp support. 
-
-## Using bioconda:
-
-https://bioconda.github.io/recipes/sniffles/README.html
+If you previously installed Sniffles1 using conda and want to upgrade to Sniffles2, you can use:
+<pre>conda update sniffles=2.2</pre>
 
 # Quick start
-Make sure you have a sorted bam file either from ngmlr or from bwa. For the later make sure you have used -M parameter for mapping to mark which alignments are primary and which are secondary!
+To call SVs from long read alignments (PacBio / ONT), you can use:
 
 <pre>
- ./sniffles -m mapped.sort.bam -v output.vcf
+ sniffles -i mapped_input.bam -v output.vcf.gz
 </pre>
 
 This produces an output.vcf file, which includes all SVs that were called by the default parameter. Note you have to adjust the parameters for low coverage cases.
 
-If you are interested in calling SVs across multiple samples: [Population calling](https://github.com/fritzsedlazeck/Sniffles/wiki/SV-calling-for-a-population)
+If you are interested in calling SVs across multiple samples: 
 
-# Test data:
-The folder test_data includes an example of a small deletion that you can run to check the correct installation of Sniffles on your system. See the README in that folder for instructions and approximately runtime. 
+First call each sample individually, including the <pre> snf </pre> tag
+<pre> sniffles --input sample1.bam --snf sample1.snf </pre> 
+
+Combined calling using multiple `.snf` files into a single `.vcf`: 
+<pre>sniffles --input sample1.snf sample2.snf ... sampleN.snf --vcf multisample.vcf.gz</pre>
+
+To call mosaic SVs, the *--mosaic* option should be added, i.e.:
+
+<pre>sniffles --input mapped_input.bam --vcf output.vcf --mosaic</pre>
+
