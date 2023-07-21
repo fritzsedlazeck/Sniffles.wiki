@@ -32,7 +32,7 @@ This produces an output.vcf file, which includes all SVs that were called by the
 
 If you are interested in calling SVs across multiple samples: 
 
-First call each sample individually, including the <pre> snf </pre> tag
+First call each sample individually, including the `snf` tag
 <pre> sniffles --input sample1.bam --snf sample1.snf </pre> 
 
 Combined calling using multiple `.snf` files into a single `.vcf`: 
