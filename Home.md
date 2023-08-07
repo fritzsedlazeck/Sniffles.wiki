@@ -16,7 +16,7 @@ Furthermore, Sniffles incorporates multiple auto tuning functions to determine d
 You can install Sniffles2 using pip or conda using:
 <pre> pip install sniffles </pre>
 or
-<pre> conda install sniffles=2.0 </pre>
+<pre> conda install sniffles=2.2 </pre>
 
 If you previously installed Sniffles1 using conda and want to upgrade to Sniffles2, you can use:
 <pre>conda update sniffles=2.2</pre>
