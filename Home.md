@@ -41,4 +41,3 @@ Combined calling using multiple `.snf` files into a single `.vcf`:
 To call mosaic SVs, the *--mosaic* option should be added, i.e.:
 
 <pre>sniffles --input mapped_input.bam --vcf output.vcf --mosaic</pre>
-
