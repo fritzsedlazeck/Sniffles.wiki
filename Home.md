@@ -8,9 +8,9 @@ Furthermore, Sniffles incorporates multiple auto tuning functions to determine d
 # Download
 [Newest release](https://github.com/fritzsedlazeck/Sniffles/releases)
 
-[Code (.zip)](https://github.com/fritzsedlazeck/Sniffles/archive/refs/tags/v2.2.zip)
+[Code (.zip)](https://github.com/fritzsedlazeck/Sniffles/archive/refs/tags/v2.3.3.zip)
 
-[Code (.tar.gz)](https://github.com/fritzsedlazeck/Sniffles/archive/refs/tags/v2.2.tar.gz)
+[Code (.tar.gz)](https://github.com/fritzsedlazeck/Sniffles/archive/refs/tags/v2.3.3.tar.gz)
 
 # Installation
 You can install Sniffles2 using pip or conda using:
